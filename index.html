@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ready To Travel</title>
+    <link rel="stylesheet" href="./Css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo"> ReadyToTravel</div>
+        <div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="booking-container">
+        <h2>Choose Your Destination</h2>
+
+        <select name="from" class="field" title="Select departure city">
+            <option>From</option>
+            <option>Kolkata</option>
+            <option>Odissa</option>
+            <option>Jharkhand</option>
+        </select>
+
+        <select name="to" class="field" title="Select destination city">
+            <option>To</option>
+            <option>Bangalore</option>
+            <option>Chennai</option>
+            <option>Hyderabad</option>
+        </select>
+
+        <div class="row">
+            <input type="date" class="field" title="Select travel date">
+            <input type="time" class="field" title="Select travel time">
+            <select name="passenger" class="field" title="Select number of passengers">
+                <option>Passenger</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+            </select>
+        </div>
+
+        <button class="search-btn">Search Bus</button>
+    </div>
+</body>
+
+</html>
